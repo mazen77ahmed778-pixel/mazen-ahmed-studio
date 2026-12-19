@@ -7,12 +7,12 @@ const projectDetails = {
   thunder: {category:"CONTENT DESIGN / 2026",title:"Thunder Production",body:"تصاميم محتوى وسرد بصري حول الإنتاج المرئي، مع رسائل إعلانية وتعريفية مرتبطة بخدمات الإنتاج.",note:"مرجع المشروع: ملف الأعمال المرسل، الصفحة 11."}
 };
 const projectImages = {
-  keef: ["keef-05.jpg", "keef-06.jpg"],
-  qutaibi: ["qutaibi-gold-07.jpg"],
-  bank: ["qutaibi-bank-10.jpg"],
-  alsmo: ["alsmo-08.jpg"],
-  tedx: ["tedx-aden-youth-13.jpg", "tedx-aden-youth-14.jpg"],
-  thunder: ["thunder-11.jpg"]
+  keef: ["assets/projects/keef-05.jpg", "assets/projects/keef-06.jpg"],
+  qutaibi: ["assets/projects/qutaibi-gold-07.jpg"],
+  bank: ["assets/projects/qutaibi-bank-10.jpg"],
+  alsmo: ["assets/projects/alsmo-08.jpg"],
+  tedx: ["assets/projects/tedx-aden-youth-13.jpg", "assets/projects/tedx-aden-youth-14.jpg"],
+  thunder: ["assets/projects/thunder-11.jpg"]
 };
 const filterButtons = document.querySelectorAll(".filter");
 const cards = document.querySelectorAll(".project-card");
