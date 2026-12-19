@@ -4,7 +4,9 @@ const projectDetails = {
   bank: {category:"BRAND APPLICATIONS / 2026",title:"بنك القطيبي الإسلامي",body:"مجموعة من التطبيقات البصرية والمواد الإعلانية المرتبطة ببنك القطيبي الإسلامي.",note:"مرجع المشروع: ملف الأعمال المرسل، الصفحة 10."},
   alsmo: {category:"PRODUCT CAMPAIGN / 2026",title:"السمو",body:"تصاميم إعلانية لمنتجات السمو، تتضمن إبراز العبوات وتقديمها ضمن مشاهد بصرية بألوان واتجاهات مختلفة.",note:"مرجع المشروع: ملف الأعمال المرسل، الصفحة 8."},
   tedx: {category:"EVENT VISUALS / 2026",title:"TEDx Aden Youth",body:"مجموعة من المواد البصرية للفعالية، تشمل تصاميم مرتبطة بالرعاة والهوية ومحتوى الفعالية.",note:"مرجع المشروع: ملف الأعمال المرسل، الصفحتان 13 و14."},
-  thunder: {category:"CONTENT DESIGN / 2026",title:"Thunder Production",body:"تصاميم محتوى وسرد بصري حول الإنتاج المرئي، مع رسائل إعلانية وتعريفية مرتبطة بخدمات الإنتاج.",note:"مرجع المشروع: ملف الأعمال المرسل، الصفحة 11."}
+  thunder: {category:"CONTENT DESIGN / 2026",title:"Thunder Production",body:"تصاميم محتوى وسرد بصري حول الإنتاج المرئي، مع رسائل إعلانية وتعريفية مرتبطة بخدمات الإنتاج.",note:"مرجع المشروع: ملف الأعمال المرسل، الصفحة 11."},
+  suntop: {category:"COMMERCIAL CAMPAIGN / 2026",title:"سنتوب — حملة تجارية",body:"معالجة إعلانية لمنتج سنتوب ضمن محتوى بصري يركز على حضور المنتج ورسالة الحملة.",note:"مرجع المشروع: ملف الأعمال المرسل، الصفحة 9."},
+  yemeni: {category:"VISUAL ART / 2026",title:"روح يمنية — أعمال فنية",body:"تجارب فنية ورسومات مستوحاة من العناصر البصرية والروح الثقافية اليمنية.",note:"مرجع المشروع: ملف الأعمال المرسل، الصفحة 3."}
 };
 const projectImages = {
   keef: ["assets/projects/keef-05.jpg", "assets/projects/keef-06.jpg"],
@@ -12,7 +14,9 @@ const projectImages = {
   bank: ["assets/projects/qutaibi-bank-10.jpg"],
   alsmo: ["assets/projects/alsmo-08.jpg"],
   tedx: ["assets/projects/tedx-aden-youth-13.jpg", "assets/projects/tedx-aden-youth-14.jpg"],
-  thunder: ["assets/projects/thunder-11.jpg"]
+  thunder: ["assets/projects/thunder-11.jpg"],
+  suntop: ["assets/projects/suntop-09.jpg"],
+  yemeni: ["assets/projects/yemeni-art-03.jpg"]
 };
 const filterButtons = document.querySelectorAll(".filter");
 const cards = document.querySelectorAll(".project-card");
