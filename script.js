@@ -6,6 +6,14 @@ const projectDetails = {
   tedx: {category:"EVENT VISUALS / 2026",title:"TEDx Aden Youth",body:"مجموعة من المواد البصرية للفعالية، تشمل تصاميم مرتبطة بالرعاة والهوية ومحتوى الفعالية.",note:"مرجع المشروع: ملف الأعمال المرسل، الصفحتان 13 و14."},
   thunder: {category:"CONTENT DESIGN / 2026",title:"Thunder Production",body:"تصاميم محتوى وسرد بصري حول الإنتاج المرئي، مع رسائل إعلانية وتعريفية مرتبطة بخدمات الإنتاج.",note:"مرجع المشروع: ملف الأعمال المرسل، الصفحة 11."}
 };
+const projectImages = {
+  keef: ["assets/projects/keef-05.jpg", "assets/projects/keef-06.jpg"],
+  qutaibi: ["assets/projects/qutaibi-gold-07.jpg"],
+  bank: ["assets/projects/qutaibi-bank-10.jpg"],
+  alsmo: ["assets/projects/alsmo-08.jpg"],
+  tedx: ["assets/projects/tedx-aden-youth-13.jpg", "assets/projects/tedx-aden-youth-14.jpg"],
+  thunder: ["assets/projects/thunder-11.jpg"]
+};
 const filterButtons = document.querySelectorAll(".filter");
 const cards = document.querySelectorAll(".project-card");
 filterButtons.forEach(button => button.addEventListener("click", () => {
@@ -19,7 +27,8 @@ const dialogContent = document.querySelector(".dialog-content");
 document.querySelectorAll(".project-open").forEach(button => button.addEventListener("click", () => {
   const card = button.closest(".project-card");
   const project = projectDetails[card.dataset.project];
-  dialogContent.innerHTML = `<p class="eyebrow">${project.category}</p><h2>${project.title}</h2><p>${project.body}</p><p class="dialog-note">${project.note}</p>`;
+  const gallery = (projectImages[card.dataset.project] || []).map((src, index) => `<figure class="dialog-image"><img src="${src}" alt="${project.title} — صورة ${index+1}"></figure>`).join("");
+  dialogContent.innerHTML = `<p class="eyebrow">${project.category}</p><h2>${project.title}</h2><p>${project.body}</p><div class="dialog-gallery">${gallery}</div><p class="dialog-note">${project.note}</p>`;
   dialog.showModal();
 }));
 document.querySelector(".dialog-close").addEventListener("click", () => dialog.close());
